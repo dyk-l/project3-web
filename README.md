@@ -38,4 +38,4 @@ python -m venv .venv
 
 本项目面向本地课堂演示。部署前需另行配置生产密钥、域名、静态资源及关闭 DEBUG。
 
-若要直接查看四篇示例文章，创建管理员后运行 ` .\.venv\Scripts\python.exe manage.py load_posts 你的账号名 `。手动按课件演示时可跳过此步。
+若要直接查看四篇示例文章，创建管理员后运行 ` .\.venv\Scripts\python.exe manage.py load_posts 你的账号名 `。
