@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block body %}<article><small>403 / 禁止访问</small><h1>只有作者可以编辑这篇文章</h1><p>当前账号 {{ user.first_name|default:user.username }} 无权修改 {{ post.owner.first_name|default:post.owner.username }} 的文章《{{ post.title }}》（#{{ post.pk }}）。</p><a class="btn" href="{% url 'detail' post.pk %}">阅读原文 →</a></article>{% endblock %}
+

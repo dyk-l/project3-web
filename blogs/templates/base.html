@@ -1,0 +1,10 @@
+{% load static %}<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>断云客的手记 · 个人博客</title><link rel="stylesheet" href="{% static 'style.css' %}?v=3">
+<header><a class="logo" href="/"><i>云</i>断云客的手记</a><nav><a href="/">文章</a>
+{% if user.is_authenticated %}<span>{{ user.first_name|default:user.username }}</span><a class="btn" href="{% url 'create' %}">＋ 写文章</a><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button>退出</button></form>
+{% else %}<a class="btn" href="{% url 'login' %}">作者登录</a>{% endif %}</nav></header>
+<main>{% for message in messages %}<aside>{{ message }}</aside>{% endfor %}{% block body %}{% endblock %}</main>
+<footer>断云客的手记　 /　 深圳</footer></html>
+
+

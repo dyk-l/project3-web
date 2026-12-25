@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block body %}
+<section><div><small>深 圳　·　随 笔 与 诗 词</small><h1>断云客 <i>云客</i></h1><p>世界上有两个我，一个像我，不是我，<wbr>一个是我，不像我。</p></div></section>
+<h2>文集 <small>共 {{ posts|length }} 篇</small></h2>
+{% for post in posts %}<a class="row" href="{% url 'detail' post.pk %}"><time>{{ post.date_added|date:'Y 年 m 月 d 日' }}</time><div><strong>{{ post.title }}</strong><p>{{ post.text|truncatechars:40 }}</p></div><small>{{ post.owner.first_name|default:post.owner.username }}　→</small></a>{% empty %}还没有文章。{% endfor %}{% endblock %}
+

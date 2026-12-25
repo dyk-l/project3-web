@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block body %}<article class="login"><h1>作者登录</h1><form method="post">{% csrf_token %}{{ form.as_p }}<input type="hidden" name="next" value="{{ next }}"><button class="btn">登录</button></form></article>{% endblock %}
+

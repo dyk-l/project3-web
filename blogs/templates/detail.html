@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block body %}<article class="{% if post.title == '蝶恋花·寄怀' %}poem{% endif %}"><a href="/">← 全部文章</a><h1>{{ post.title }}</h1>
+<small>作者 {{ post.owner.first_name|default:post.owner.username }}　·　{{ post.date_added|date:'Y.m.d H:i' }}　·　文章 #{{ post.pk }}</small>
+<div class="body">{{ post.text|linebreaks }}{% if post.title == '蝶恋花·寄怀' %}<i>云客</i>{% endif %}</div>
+{% if user == post.owner %}<a class="btn" href="{% url 'edit' post.pk %}">编辑文章</a>{% endif %}</article>{% endblock %}
+

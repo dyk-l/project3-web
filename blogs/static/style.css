@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+:root{--ink:#253832;--red:#9f382b;--line:#cfc5af;--kai:STKaiti,KaiTi,"Kaiti SC","STSong",serif}
+body{background:radial-gradient(ellipse at top,#fcfaf2,transparent 76%),#f3efdf;color:var(--ink);font:17px/1.8 "Songti SC",SimSun,serif;margin:auto;width:min(92%,1100px);min-height:100vh;overflow-wrap:anywhere}
+a,button{cursor:pointer;color:inherit;text-decoration:none}a:hover,button:hover,.row:hover strong{color:var(--red)}
+button{font:inherit;background:none;border:none}header,nav,.row,h2,.logo{display:flex;align-items:center;gap:24px}
+header{padding:18px 0;border-bottom:3px double var(--line);justify-content:space-between}
+.logo{font: bold 26px var(--kai);letter-spacing:3px;gap:11px}
+i{display:inline-grid;place-items:center;border-radius:4px;background:var(--red);font:normal 21px var(--kai);color:#fff5df;border:1px solid var(--red);box-shadow:inset 0 0 0 2px #f7edda;padding:5px 6px;transform:rotate(-4deg);line-height:1.1;letter-spacing:0}
+.btn{display:inline-block;border:1px solid var(--red);padding:5px 16px;color:var(--red);background:#fdf7e9;border-radius:3px;letter-spacing:2px}
+.btn:hover{color:white;background:var(--red)}
+section{background:url(landscape.svg) right center/100% 100% no-repeat;aspect-ratio:1100/310;display:grid;align-items:center;padding-left:6%;border-bottom:1px solid var(--line)}
+section small,h2 small,time,footer,article small,.row small{font-size:14px;color:#696957}
+section small{color:var(--red);letter-spacing:2px}
+h1,h2,strong{font-family:var(--kai);line-height:1.35}
+section h1{font-size:clamp(42px,6vw,70px);letter-spacing:9px;margin:8px 0;display:flex;align-items:center}
+section i,.body i{writing-mode:vertical-rl;font-size:16px;letter-spacing:2px}
+section p{max-width:19em;margin:0;font:20px/1.85 var(--kai)}
+h2,.row,footer{width:min(100%,930px);margin:auto}
+h2{margin:25px auto 4px;font-size:26px;gap:12px;letter-spacing:5px}
+h2:before{content:"";background:var(--red);width:4px;height:21px}h2 small{letter-spacing:1px;font-weight:400}
+.row{padding:18px 0;border-bottom:1px solid var(--line);gap:32px}
+.row div{flex:1}.row strong{font-size:23px}.row p{margin:4px 0 0;font-size:15px;color:#565d53}
+.row small{color:var(--red)}footer{text-align:center;letter-spacing:3px;padding:30px 0}
+article{max-width:760px;margin:45px auto}article h1{font-size:35px;margin:22px 0 8px}
+.body{border-top:1px solid var(--line);margin:24px 0;font-size:19px;line-height:2}
+.poem{position:relative;text-align:center;max-width:none;background:linear-gradient(#fffdf644,#fffdf600),url(landscape.svg) bottom right/100% auto no-repeat;padding:50px 10px clamp(160px,21vw,255px);margin:18px auto;border:1px solid var(--line)}
+.poem>a:first-child{position:absolute;top:16px;left:20px;font-size:15px}
+.poem h1{letter-spacing:6px;font-size:40px}.poem .body{border:0;font:clamp(20px,2.1vw,26px)/2.05 var(--kai);margin-bottom:8px}
+.poem br:nth-of-type(2){display:block;content:"";margin-bottom:18px}
+.poem .body p{margin-bottom:14px}.poem i{font-size:15px}
+.login{max-width:410px}aside{color:var(--red);margin:15px 0}input,textarea{display:block;width:100%;font:inherit;background:#fffcf5;border:1px solid #aaa38f;padding:10px;margin:5px 0 16px}input:focus,textarea:focus{outline:1px solid var(--red)}.errorlist{color:var(--red)}
+@media(max-width:850px){section{aspect-ratio:auto;min-height:265px;background-size:auto 225px;background-position:bottom right;padding:28px 12px 50px}section div{background:radial-gradient(ellipse at left,#faf7eb 50%,transparent 75%)}section p{font-size:17px;max-width:16em}.row{gap:14px}}
+@media(max-width:680px){header,nav{flex-wrap:wrap;gap:10px}.logo{font-size:20px;letter-spacing:1px}nav{font-size:14px}nav>a:first-child{display:none}.btn{padding:4px 9px}section{min-height:325px;align-items:start;background-size:auto 158px}section div{background:none}.row{display:grid;grid-template-columns:1fr auto;gap:4px}.row div{grid-row:2;grid-column:1/-1}.row strong{font-size:21px}.poem{padding:65px 4px 135px;background-size:auto 110px}.poem h1{font-size:29px;letter-spacing:2px}.poem .body{font-size:clamp(13px,4.25vw,20px);line-height:2.4}.poem small{font-size:12px}}
+section wbr{display:block}section p{max-width:16em;text-wrap:balance}.poem .body br:nth-of-type(2){line-height:3.2}@media(max-width:680px){section p{font-size:16px;max-width:16em}.poem .body{font-size:min(4.17vw,20px)}}
+.poem .body p br:nth-of-type(2){display:block;content:"";margin:0 0 0.75em}
